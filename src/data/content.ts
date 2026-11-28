@@ -133,6 +133,10 @@ export const productLinks = {
   pycashflowSite: 'https://pycashflow.com/',
   pycashflowWebApp: 'https://app.pycashflow.com/',
   pycashflowAppStore: 'https://apps.apple.com/us/app/pycashflow/id6763399685',
+  forkscribeSite: 'https://forkscribe.com/',
+  forkscribeAppStore: 'https://apps.apple.com/us/app/forkscribe/id6838331075',
+  techFlowRunnerSite: 'https://h3consultingpartners.com/Tech-Flow-Game/',
+  techFlowRunnerAppStore: 'https://apps.apple.com/us/app/tech-flow-runner/id6780933004',
 } as const;
 
 export type ProjectStatus = 'available' | 'in-development';
@@ -199,6 +203,44 @@ export const projects: Project[] = [
       { label: 'Visit pycashflow.com', href: productLinks.pycashflowSite },
       { label: 'Open the web app', href: productLinks.pycashflowWebApp },
       { label: 'View on the App Store', href: productLinks.pycashflowAppStore },
+    ],
+  },
+  {
+    name: 'Forkscribe',
+    kind: 'iOS app',
+    status: 'available',
+    // Features as described on https://forkscribe.com/.
+    description:
+      'A private recipe manager, meal log, and nutrition tracker for iPhone and iPad that keeps your cookbook as ordinary files in storage you choose—no account, no ads, and no tracking.',
+    highlights: [
+      'Recipes stay as open Schema.org files in iCloud Drive or any Files location',
+      'Meal logging with estimates for 33 nutrients from built-in USDA food data',
+      'Quick Log by voice, photo, or plain words with on-device Apple Intelligence',
+      'Optional Apple Health sync, plus Siri and Shortcuts',
+    ],
+    tags: ['iOS & iPadOS', 'Recipes', 'Nutrition', 'Apple Health'],
+    links: [
+      { label: 'Visit forkscribe.com', href: productLinks.forkscribeSite },
+      { label: 'View on the App Store', href: productLinks.forkscribeAppStore },
+    ],
+  },
+  {
+    name: 'Tech Flow Runner',
+    kind: 'iOS game',
+    status: 'available',
+    // Features as described on https://h3consultingpartners.com/Tech-Flow-Game/.
+    description:
+      'A fast-paced neon endless runner for iPhone and iPad, in full 3D. Jump, duck, and dash a robot runner through a circuit-board city—free to play, fully offline, with no accounts and no tracking.',
+    highlights: [
+      'Endless runs, a twenty-level Level Mode, and a new Daily Seed course every day',
+      'Combos up to 8×, power-ups, run modifiers, and a Mainframe boss fight',
+      'Game Center leaderboards and achievements, with an original soundtrack',
+      'Touch controls or Xbox, PlayStation, and MFi controllers',
+    ],
+    tags: ['iOS & iPadOS', 'Arcade game', 'Game Center'],
+    links: [
+      { label: 'Visit the game site', href: productLinks.techFlowRunnerSite },
+      { label: 'View on the App Store', href: productLinks.techFlowRunnerAppStore },
     ],
   },
   {
