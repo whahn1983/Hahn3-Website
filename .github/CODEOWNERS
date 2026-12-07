@@ -1,0 +1,4 @@
+# Request a review from the repository owner on every pull request, including
+# the ones Dependabot opens (Dependabot assigns reviewers from this file).
+# Takes effect once this file is on the default branch (main).
+* @whahn1983
