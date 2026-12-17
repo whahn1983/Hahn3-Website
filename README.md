@@ -162,6 +162,10 @@ Pull requests get the full build and validation but never deploy.
   third-party requests.
 - Icons are original line drawings in `src/lib/icons.ts`; the GitHub mark (Primer Octicons, MIT)
   is rendered only when a GitHub profile URL is configured.
+- `package.json` `overrides` pins `css-what` to `^8.1.0` to clear its security advisories
+  (GHSA-2xp8-p559-r942, GHSA-4x64-245j-54h4, GHSA-9j36-46c5-8qff). It comes in only through
+  Astro’s optional `svgo` dependency, which this site doesn’t enable; `svgo@4.1.0` still asks for
+  `css-what@^7`. Drop the override once a newer `svgo` accepts `css-what@^8.1.0`.
 
 ## Launch checklist
 
